@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GERMAX Corretora de Seguros — Confresa-MT</title>
+<meta name="description" content="Seguro sem enrolação, proteção de verdade. GERMAX Corretora de Seguros em Confresa-MT: auto, vida, residencial, rural, empresarial e mais.">
+<meta name="theme-color" content="#111111">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"InsuranceAgency","name":"GERMAX Corretora de Seguros","telephone":"+55 66 98426-1760","url":"https://www.instagram.com/germaxcorretora/","address":{"@type":"PostalAddress","streetAddress":"Av. Canaã (anexo ao Banco Santander)","addressLocality":"Confresa","addressRegion":"MT","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"17:30"}],"sameAs":["https://www.instagram.com/germaxcorretora/"]}</script>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('germax_tema');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro';document.documentElement.setAttribute('data-tema',t)}catch(e){}</script>
+</head>
+<body>
+<header class="topo">
+  <a href="#inicio" class="logo-link"><img src="logo.png" alt="GERMAX Corretora de Seguros - coruja" class="logo-topo"></a>
+  <nav class="menu" id="menu">
+    <a href="#inicio">Início</a><a href="#seguros">Seguros</a><a href="#como-funciona">Como funciona</a><a href="#sobre">Sobre</a><a href="#galeria">Galeria</a><a href="#localizacao">Localização</a><a href="#depoimentos">Depoimentos</a><a href="#faq">FAQ</a><a href="#contato">Contato</a>
+  </nav>
+  <div class="topo-acoes">
+    <span id="saudacao" class="saudacao hidden"></span>
+    <button id="btnTema" class="btn btn-ghost btn-tema" aria-label="Alternar tema claro/escuro" title="Alternar tema">🌙</button>
+    <button id="btnAdmin" class="btn btn-dourado hidden">Painel admin</button>
+    <button id="btnMinhaArea" class="btn btn-outline hidden">Minha área</button>
+    <button id="btnSair" class="btn btn-ghost hidden">Sair</button>
+    <button id="btnEntrar" class="btn btn-dourado">Entrar</button>
+    <a href="#cotacao" class="btn btn-preto">Pedir cotação</a>
+    <button id="btnMenu" class="btn-menu" aria-label="Abrir menu">☰</button>
+  </div>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <img src="logo.png" alt="GERMAX Corretora de Seguros" class="logo-hero">
+  <h1>Seguro sem enrolação,<br>proteção de verdade.</h1>
+  <p class="sub">A gente entende, compara e resolve pra você. Cotação rápida em Confresa-MT e região.</p>
+  <p id="statusAberto" class="status-aberto" aria-live="polite"></p>
+  <p class="frase">Seguro bom é o que cabe no seu bolso e protege o que importa.</p>
+  <div class="hero-botoes">
+    <a class="btn btn-whats" target="_blank" href="https://wa.me/5566984261760?text=Ol%C3%A1!%20Quero%20uma%20cota%C3%A7%C3%A3o%20da%20GERMAX.">Pedir cotação no WhatsApp</a>
+    <a class="btn btn-preto" href="#seguros">Ver seguros</a>
+  </div>
+  <div class="mini-cards">
+    <div><strong>Resposta rápida</strong><span>Sem demora para cotar</span></div>
+    <div><strong>Comparação entre seguradoras</strong><span>Você escolhe com clareza</span></div>
+    <div><strong>Atendimento humano</strong><span>Quem te atende é gente</span></div>
+  </div>
+  <small class="aviso">Coberturas dependem do produto, análise e condições contratuais.</small>
+</section>
+
+<section id="seguros" class="secao">
+  <h2>Nossos seguros</h2>
+  <p>Escolha o que você precisa. Clique em Cotar e o formulário já vem preenchido.</p>
+  <input id="buscaSeguro" type="search" placeholder="Buscar seguro... ex: auto, vida, pet">
+  <div class="grid" id="gridSeguros"></div>
+</section>
+
+<section id="guia" class="secao">
+  <h2>Qual seguro é pra mim?</h2>
+  <p>Toque no que você quer proteger e a gente te leva direto pra cotação.</p>
+  <div class="chips" id="chipsGuia"></div>
+  <div id="resultadoGuia" class="resultado-guia hidden"></div>
+</section>
+
+<section id="como-funciona" class="secao bege">
+  <h2>Como funciona</h2>
+  <ol class="passos">
+    <li><b>1. Você conta o que precisa</b><span>Manda no WhatsApp ou no formulário.</span></li>
+    <li><b>2. A gente compara as opções</b><span>Buscamos entre as seguradoras parceiras.</span></li>
+    <li><b>3. Você escolhe com clareza</b><span>Sem jargão, sem letra miúda escondida.</span></li>
+    <li><b>4. A gente cuida depois da venda</b><span>Renovação, dúvida e sinistro com a gente.</span></li>
+  </ol>
+</section>
+
+<section id="sobre" class="secao">
+  <h2>Sobre a GERMAX</h2>
+  <p><b>Germano Max / GERMAX</b> — Corretora de Seguros em Confresa-MT. Missão: proteger o que importa com clareza e preço justo.</p>
+  <div class="valores"><span>Clareza</span><span>Cuidado</span><span>Agilidade</span><span>Confiança</span></div>
+  <p><b>WhatsApp:</b> (66) 98426-1760<br><b>Instagram:</b> <a target="_blank" rel="noopener" href="https://www.instagram.com/germaxcorretora/">@germaxcorretora</a><br><b>Endereço:</b> Av. Canaã, Confresa-MT (anexo ao prédio do Banco Santander)<br><b>Atendimento:</b> segunda a sexta, das 8h30 às 17h30</p>
+  <p class="muted">Parcerias comerciais mediadas por representante — confirme as seguradoras ativas com a GERMAX. Parceiros: Porto Seguro, Bradesco Seguros, Allianz, SulAmérica, HDI, Liberty, Tokio Marine, Zurich, Mapfre, Azul Seguros, Alfa.</p>
+</section>
+
+<section id="galeria" class="secao hidden">
+  <h2>Nosso escritório</h2>
+  <p>Venha tomar um café e conversar sobre o seu seguro.</p>
+  <div class="galeria" id="galeria-grid"></div>
+</section>
+
+<section id="localizacao" class="secao bege">
+  <h2>Onde estamos</h2>
+  <div class="loc-grid">
+    <div class="loc-info card">
+      <h3>📍 GERMAX Corretora</h3>
+      <p>Av. Canaã, Confresa-MT<br>Anexo ao prédio do Banco Santander</p>
+      <h3>🕗 Horário</h3>
+      <ul class="horarios" id="listaHorarios">
+        <li data-dia="1"><span>Segunda</span><b>8h30 – 17h30</b></li>
+        <li data-dia="2"><span>Terça</span><b>8h30 – 17h30</b></li>
+        <li data-dia="3"><span>Quarta</span><b>8h30 – 17h30</b></li>
+        <li data-dia="4"><span>Quinta</span><b>8h30 – 17h30</b></li>
+        <li data-dia="5"><span>Sexta</span><b>8h30 – 17h30</b></li>
+        <li data-dia="6"><span>Sábado</span><b>Fechado</b></li>
+        <li data-dia="0"><span>Domingo</span><b>Fechado</b></li>
+      </ul>
+      <div class="hero-botoes" style="justify-content:flex-start;margin:12px 0 0">
+        <a class="btn btn-preto" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Cana%C3%A3,+Confresa+-+MT">Como chegar</a>
+        <button type="button" class="btn btn-ghost" id="btnCopiarEnd">Copiar endereço</button>
+      </div>
+    </div>
+    <div class="mapa"><iframe title="Mapa da GERMAX em Confresa-MT" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Cana%C3%A3,+Confresa+-+MT&output=embed"></iframe></div>
+  </div>
+</section>
+
+<section id="depoimentos" class="secao bege">
+  <h2>Quem já é GERMAX</h2>
+  <div class="grid">
+    <blockquote>“Cotação rápida e explicou tudo sem enrolação.”<footer>— Cliente em Confresa-MT</footer></blockquote>
+    <blockquote>“Fez o seguro da minha caminhonete e do meu maquinário com preço justo.”<footer>— Produtor rural</footer></blockquote>
+    <blockquote>“Quando precisei, ele resolveu. Isso não tem preço.”<footer>— Motorista de aplicativo</footer></blockquote>
+  </div>
+</section>
+
+<section id="faq" class="secao">
+  <h2>Perguntas frequentes</h2>
+  <details open><summary>O que é franquia?</summary><p>É a parte que você paga em um sinistro com conserto. O resto a seguradora cobre, conforme sua apólice.</p></details>
+  <details><summary>Preciso pagar para cotar?</summary><p>Não. A cotação é sem custo e sem compromisso.</p></details>
+  <details><summary>Quanto tempo demora?</summary><p>Na maioria dos casos, no mesmo dia, com os dados completos.</p></details>
+  <details><summary>Posso parcelar?</summary><p>Sim, na maioria dos produtos, no cartão ou boleto, conforme a seguradora.</p></details>
+  <details><summary>O que fazer em caso de sinistro?</summary><p>Chama a GERMAX no WhatsApp na hora. A gente te orienta passo a passo.</p></details>
+</section>
+
+<section id="cotacao" class="secao bege">
+  <h2>Pedir cotação</h2>
+  <p>Preencha e a gente te chama. Se estiver logado, sua cotação aparece em Minha área.</p>
+  <form id="formCotacao" class="form">
+    <label>Nome completo<input name="nome" required placeholder="Seu nome"></label>
+    <label>WhatsApp<input name="whatsapp" required placeholder="(66) 99999-9999"></label>
+    <label>Tipo de seguro<select name="tipo" id="tipoSeguro"></select></label>
+    <label>Cidade<input name="cidade" value="Confresa-MT"></label>
+    <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Ex: Quero cotar seguro do meu carro..."></textarea></label>
+    <button class="btn btn-preto" type="submit">Enviar cotação</button>
+    <p id="msgCotacao" class="msg"></p>
+    <button type="button" id="btnWhatsCotacao" class="btn btn-whats hidden">Enviar essa cotação pelo WhatsApp</button>
+  </form>
+  <p class="muted">LGPD: Seus dados são usados só para atender sua cotação.</p>
+</section>
+
+<section id="contato" class="secao">
+  <h2>Contato</h2>
+  <p>WhatsApp (66) 98426-1760 • Instagram <a target="_blank" rel="noopener" href="https://www.instagram.com/germaxcorretora/">@germaxcorretora</a><br>Av. Canaã, Confresa-MT (anexo ao Banco Santander)<br>Segunda a sexta, das 8h30 às 17h30</p>
+  <div class="hero-botoes" style="justify-content:flex-start">
+    <a class="btn btn-whats" target="_blank" href="https://wa.me/5566984261760?text=Ol%C3%A1!%20Quero%20uma%20cota%C3%A7%C3%A3o%20da%20GERMAX.">Chamar no WhatsApp</a>
+    <a class="btn btn-preto" target="_blank" rel="noopener" href="https://www.instagram.com/germaxcorretora/">Seguir no Instagram</a>
+    <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Cana%C3%A3,+Confresa+-+MT">Como chegar</a>
+  </div>
+</section>
+</main>
+
+<footer><img src="logo.png" alt="GERMAX" class="logo-footer"><p>© 2026 GERMAX Corretora de Seguros — Confresa-MT. Seguro sem enrolação.<br><a target="_blank" rel="noopener" href="https://www.instagram.com/germaxcorretora/">Instagram @germaxcorretora</a> • <a target="_blank" rel="noopener" href="https://wa.me/5566984261760">WhatsApp (66) 98426-1760</a></p></footer>
+
+<!-- LOGIN / MINHA ÁREA -->
+<div id="modalLogin" class="modal hidden">
+  <div class="modal-card">
+    <button class="fechar" id="fecharLogin">×</button>
+    <img src="logo.png" alt="GERMAX" class="logo-login">
+    <div class="abas"><button id="abaEntrar" class="aba ativa">Entrar</button><button id="abaCriar" class="aba">Criar conta</button></div>
+    <form id="formEntrar" class="form">
+      <label>E-mail<input name="email" type="email" required></label>
+      <label>Senha<input name="senha" type="password" required></label>
+      <label class="check"><input type="checkbox" id="lembrarEntrar" checked> Lembrar de mim / Manter conectado</label>
+      <button class="btn btn-preto" type="submit">Entrar</button>
+      <button type="button" id="btnEsqueci" class="link">Esqueci a senha</button>
+      <p id="msgEntrar" class="msg"></p>
+    </form>
+    <form id="formCriar" class="form hidden">
+      <label>Nome<input name="nome" required></label>
+      <label>E-mail<input name="email" type="email" required></label>
+      <label>WhatsApp<input name="whatsapp"></label>
+      <label>Senha<input name="senha" type="password" required minlength="6"></label>
+      <label class="check"><input type="checkbox" id="lembrarCriar" checked> Lembrar de mim</label>
+      <label class="check"><input type="checkbox" required> Aceito o uso dos meus dados para atender minha cotação (LGPD)</label>
+      <button class="btn btn-dourado" type="submit">Criar minha conta</button>
+      <p id="msgCriar" class="msg"></p>
+    </form>
+  </div>
+</div>
+
+<div id="modalArea" class="modal hidden">
+  <div class="modal-card wide">
+    <button class="fechar" id="fecharArea">×</button>
+    <h2 id="tituloArea">Minha área</h2>
+    <p id="dadosArea" class="muted"></p>
+    <h3>Minhas cotações</h3>
+    <div id="listaCotacoes"></div>
+    <div class="hero-botoes"><a href="#cotacao" id="btnNovaCotacao" class="btn btn-preto">Nova cotação</a><a class="btn btn-whats" target="_blank" href="https://wa.me/5566984261760">Falar no WhatsApp</a></div>
+  </div>
+</div>
+
+<div id="modalAdmin" class="modal hidden">
+  <div class="modal-card wide xl">
+    <button class="fechar" id="fecharAdmin">×</button>
+    <h2>Painel admin — todas as cotações</h2>
+    <p id="resumoAdmin" class="muted"></p>
+    <div class="adm-filtros">
+      <input id="admBusca" type="search" placeholder="Buscar por nome, WhatsApp, seguro...">
+      <select id="admStatus"><option value="">Todos os status</option></select>
+      <button type="button" id="admCsv" class="btn btn-ghost">Baixar planilha (CSV)</button>
+    </div>
+    <div id="listaAdmin"></div>
+  </div>
+</div>
+
+<div id="lightbox" class="modal hidden"><button class="fechar fechar-claro" id="fecharLightbox">×</button><img id="lightboxImg" alt="" class="lightbox-img"></div>
+
+<a id="zapFlutuante" class="zap-flutuante" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" href="https://wa.me/5566984261760?text=Ol%C3%A1!%20Quero%20uma%20cota%C3%A7%C3%A3o%20da%20GERMAX.">💬</a>
+<button id="btnTopo" class="btn-topo hidden" aria-label="Voltar ao topo">↑</button>
+
+<div id="cookies" class="cookies hidden"><span>Usamos cookies para melhorar sua experiência.</span><button id="aceitarCookies" class="btn btn-preto">Aceitar</button><button id="rejeitarCookies" class="btn btn-ghost">Rejeitar</button></div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

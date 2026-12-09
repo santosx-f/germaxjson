@@ -1,0 +1,40 @@
+GERMAX - SITE COM BANCO DE DADOS PRÓPRIO (Node.js + SQLite)
+===========================================================
+Arquivos do banco/servidor: banco.js, package.json, package-lock.json
+
+COMO RODAR (jeito fácil: Windows = clique 2x em iniciar.bat | Mac/Linux = ./iniciar.sh)
+1) Instale o Node.js 18 ou mais novo (https://nodejs.org)
+2) Nesta pasta, rode:   npm install
+3) Rode:                npm start
+4) Abra http://localhost:3000
+
+ADMIN
+- E-mail: germaxcentral@gmail.com
+- Na 1ª execução o servidor cria o admin e MOSTRA A SENHA no terminal (uma vez só).
+- Para escolher a senha: defina ADMIN_SENHA antes de iniciar
+  (ex.: ADMIN_SENHA="minha-senha-forte" npm start). Só vale se o admin ainda não existir.
+- Cliente esqueceu a senha? O admin redefine pela rota POST /api/admin/redefinir-senha
+  (não existe mais redefinição aberta pelo site).
+
+ONDE FICAM OS DADOS
+- Arquivo germax.db (SQLite) nesta pasta. FAÇA BACKUP dele. Não envie para o público.
+- Tabelas: usuarios, cotacoes, sessoes.
+
+PUBLICAR NA INTERNET
+- Precisa de hospedagem que rode Node (Render, Railway, Fly.io, VPS...), com disco persistente
+  para o germax.db. Hospedagem só de arquivos estáticos NÃO serve.
+- Use HTTPS e inicie com NODE_ENV=production (cookie de sessão fica "Secure").
+- Variáveis opcionais: PORT, DB_FILE, ADMIN_EMAIL, ADMIN_SENHA.
+
+SEGURANÇA JÁ INCLUÍDA
+- Senhas com scrypt + salt; sessão em cookie HttpOnly; admin verificado no servidor;
+  limite de tentativas de login; só os arquivos do site são públicos.
+
+ERRO 405 / "servidor não está ativo"
+- Significa que o site foi aberto por um lugar que NÃO roda o banco.js (Live Server, GitHub Pages,
+  Netlify, duplo clique no index.html...). O login e as cotações só funcionam pelo servidor:
+  rode "npm start" e abra http://localhost:3000.
+- Se quiser deixar o site (index.html/style.css/script.js/config.js/logo.png) em uma hospedagem
+  estática e o banco.js em outra: no servidor rode com FRONT_ORIGIN=https://seusite.com
+  e em config.js coloque window.GERMAX_API = "https://url-do-servidor". Exige HTTPS nos dois.
+- Teste rápido do servidor: abra http://localhost:3000/api/saude (deve mostrar {"ok":true,...}).
