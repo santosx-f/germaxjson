@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: germax-seguros
+    runtime: static
+    buildCommand: "echo 'Arquivos prontos para publicação'"
+    staticPublishPath: .
